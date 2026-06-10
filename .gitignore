@@ -1,0 +1,6 @@
+build/
+fablecraft
+saves/
+.DS_Store
+.claude/
+.dist/
